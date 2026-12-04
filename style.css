@@ -349,6 +349,9 @@ h1 em { color: var(--blue-2); font-style: normal; text-shadow: 0 0 38px rgba(76,
 .service-price-card > strong em { color: #5d6d82; font-size: .32em; font-style: normal; letter-spacing: 0; }
 .service-price-card > p { margin: 0 0 24px; color: #5d6d82; font-size: 14px; }
 .service-price-card .btn { width: 100%; }
+.price-grid > .service-price-card { display: flex; flex-direction: column; }
+.service-price-card > h3 { margin: 0; font-size: clamp(21px, 2vw, 28px); }
+.price-grid > .service-price-card .btn { margin-top: auto; }
 .service-contact-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 18px; align-items: stretch; }
 .service-contact-layout .branch-card { display: flex; flex-direction: column; justify-content: center; }
 .map-card { min-height: 410px; padding: 8px; overflow: hidden; border-radius: 22px; }
